@@ -1,1 +1,1 @@
-Copyright &copy; Agromax, 2015
+Copyright &copy; 2015, Agromax
