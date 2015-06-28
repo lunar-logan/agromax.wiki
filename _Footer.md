@@ -1,1 +1,1 @@
-Copyright &copy; 2015 Agromax
+Copyright &copy; 2015 Anurag Gautam
